@@ -1,0 +1,1515 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Support Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- MAIN LAYOUT -->
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="sidebar-header">
+
+                <div class="logo">
+                    <i class="fa-solid fa-headset"></i>
+                    <span>Support<span class="logo-highlight">Hub</span></span>
+                </div>
+
+                <button class="sidebar-close" id="sidebarClose">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+            </div>
+
+
+            <!-- SIDEBAR MENU -->
+            <nav class="sidebar-menu">
+
+                <p class="menu-label">MAIN MENU</p>
+
+                <a href="#home" class="menu-link active">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Overview</span>
+                </a>
+
+                <a href="cases.html" class="menu-link">
+                    <i class="fa-solid fa-folder-open"></i>
+                    <span>Cases</span>
+                </a>
+
+                <a href="#knowledge" class="menu-link">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>Knowledge Base</span>
+                </a>
+
+                <a href="#faq" class="menu-link">
+                    <i class="fa-solid fa-circle-question"></i>
+                    <span>FAQs</span>
+                </a>
+
+
+                <p class="menu-label">SUPPORT</p>
+
+                <a href="#contact" class="menu-link contact-link">
+                    <i class="fa-solid fa-headset"></i>
+                    <span>Contact Support</span>
+                </a>
+
+                <a href="#requests" class="menu-link">
+                    <i class="fa-solid fa-ticket"></i>
+                    <span>Submit a Request</span>
+                </a>
+
+            </nav>
+
+
+            <!-- SIDEBAR FOOTER -->
+            <div class="sidebar-footer">
+
+                <div class="support-status">
+                    <span class="status-dot"></span>
+                    <span>Support team available</span>
+                </div>
+
+                <p>Need help? We're here for you.</p>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content" id="mainContent">
+
+            <!-- TOP NAVIGATION -->
+            <header class="topbar">
+
+                <div class="topbar-left">
+
+                    <button class="sidebar-toggle" id="sidebarToggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+
+                    <div class="breadcrumb">
+                        <span>Support Center</span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                        <strong>Overview</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="topbar-right">
+
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+
+                    <div class="user-profile">
+                        <div class="user-avatar">U</div>
+                        <span>My Account</span>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- PAGE CONTENT -->
+            <section class="page-content" id="home">
+
+                <!-- WELCOME SECTION -->
+                <section class="welcome-section">
+
+                    <div class="welcome-text">
+
+                        <span class="section-tag">CUSTOMER SUPPORT CENTER</span>
+
+                        <h1>How can we help you today?</h1>
+
+                        <p>
+                            Find answers, explore helpful resources,
+                            or connect with our support team.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+         
+<section class="search-section">
+
+    <div class="search-wrapper">
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for help, articles or topics..."
+                autocomplete="off"
+            >
+
+            <button id="searchButton">Search</button>
+
+        </div>
+
+        <!-- LIVE SEARCH SUGGESTIONS -->
+        <div class="search-suggestions" id="searchSuggestions"></div>
+
+    </div>
+
+</section>
+
+
+
+                <!-- QUICK ACCESS CARDS -->
+                <section class="quick-access">
+
+                    <div class="section-heading">
+
+                        <div>
+                            <h2>How can we assist you?</h2>
+                            <p>Choose a service to get started.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="service-grid">
+
+                        <!-- KNOWLEDGE BASE -->
+                        <a href="#knowledge" class="service-card">
+
+                            <div class="service-icon">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+
+                            <h3>Knowledge Base</h3>
+
+                            <p>
+                                Explore helpful guides and
+                                step-by-step resources.
+                            </p>
+
+                            <span class="card-link">
+                                Explore articles
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+
+                        </a>
+
+
+                        <!-- CONTACT SUPPORT -->
+                        <a href="#contact" class="service-card featured-card">
+
+                            <div class="service-icon">
+                                <i class="fa-solid fa-headset"></i>
+                            </div>
+
+                            <h3>Contact Support</h3>
+
+                            <p>
+                                Have an issue? Get in touch
+                                with our support team.
+                            </p>
+
+                            <span class="card-link">
+                                Get assistance
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+
+                        </a>
+
+
+                        <!-- REQUESTS -->
+                        <a href="#requests" class="service-card">
+
+                            <div class="service-icon">
+                                <i class="fa-solid fa-ticket"></i>
+                            </div>
+
+                            <h3>Submit a Request</h3>
+
+                            <p>
+                                Send us your enquiry or
+                                report a problem.
+                            </p>
+
+                            <span class="card-link">
+                                Submit request
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+
+                        </a>
+
+
+                        <!-- FAQ -->
+                        <a href="#faq" class="service-card">
+
+                            <div class="service-icon">
+                                <i class="fa-solid fa-circle-question"></i>
+                            </div>
+
+                            <h3>FAQs</h3>
+
+                            <p>
+                                Find quick answers to
+                                frequently asked questions.
+                            </p>
+
+                            <span class="card-link">
+                                View FAQs
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+
+                        </a>
+
+                    </div>
+
+                </section>
+
+
+               
+<!-- =====================================
+     CONTACT SUPPORT SECTION
+===================================== -->
+
+<section class="contact-section" id="contact">
+
+    <div class="contact-heading">
+
+        <span class="section-tag-red">GET IN TOUCH</span>
+
+        <h2>Contact Our Support Team</h2>
+
+        <p>
+            Tell us what's happening and we'll do our best
+            to get things sorted out for you.
+        </p>
+
+    </div>
+
+
+    <div class="contact-layout">
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="contact-information">
+
+            <div class="contact-info-content">
+
+                <span class="contact-small-heading">
+                    WE'RE HERE FOR YOU
+                </span>
+
+                <h3>Let's get your issue resolved.</h3>
+
+                <p>
+                    Whether you have a question, need technical
+                    assistance or want to report a problem,
+                    our team is ready to assist.
+                </p>
+
+            </div>
+
+
+            <div class="contact-methods">
+
+                <div class="contact-method">
+
+                    <div class="contact-method-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+
+                    <div>
+                        <h4>Email Support</h4>
+                        <p>support@example.com</p>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-method">
+
+                    <div class="contact-method-icon">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+
+                    <div>
+                        <h4>Response Time</h4>
+                        <p>We'll respond as soon as possible.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-method">
+
+                    <div class="contact-method-icon">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+
+                    <div>
+                        <h4>Customer Assistance</h4>
+                        <p>We're happy to help you.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="contact-decoration">
+                <i class="fa-solid fa-comments"></i>
+            </div>
+
+        </div>
+
+
+        <!-- CONTACT FORM -->
+
+        <div class="contact-form-container">
+
+            <div class="form-heading">
+
+                <h3>Send us a message</h3>
+
+                <p>
+                    Fill in the details below and submit your enquiry.
+                </p>
+
+            </div>
+
+
+            <form id="supportForm">
+
+                <!-- NAME AND EMAIL -->
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="customerName">
+                            Full Name <span>*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="customerName"
+                            name="name"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customerEmail">
+                            Email Address <span>*</span>
+                        </label>
+
+                        <input
+                            type="email"
+                            id="customerEmail"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- ISSUE CATEGORY -->
+
+                <div class="form-group">
+
+                    <label for="issueCategory">
+                        Issue Category <span>*</span>
+                    </label>
+
+                    <select
+                        id="issueCategory"
+                        name="category"
+                        required
+                    >
+
+                        <option value="">Select a category</option>
+
+                        <option value="Technical Support">
+                            Technical Support
+                        </option>
+
+                        <option value="Account Issues">
+                            Account Issues
+                        </option>
+
+                        <option value="General Enquiry">
+                            General Enquiry
+                        </option>
+
+                        <option value="Billing and Payments">
+                            Billing and Payments
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- SUBJECT -->
+
+                <div class="form-group">
+
+                    <label for="subject">
+                        Subject <span>*</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="Briefly describe your issue"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- MESSAGE -->
+
+                <div class="form-group">
+
+                    <label for="message">
+                        Message <span>*</span>
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        placeholder="Explain your issue in detail..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <!-- FILE ATTACHMENT -->
+
+                <div class="form-group">
+
+                    <label for="attachment">
+                        Attach File
+                        <small>(Optional)</small>
+                    </label>
+
+                    <div class="file-upload">
+
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                        <div>
+                            <p>Choose a file to upload</p>
+                            <span>Images or documents</span>
+                        </div>
+
+                        <input
+                            type="file"
+                            id="attachment"
+                            name="attachment"
+                            accept="image/*,.pdf,.doc,.docx"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- SUBMIT BUTTON -->
+
+                <button type="submit" class="submit-support">
+
+                    <span>Submit Enquiry</span>
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+
+                <p class="form-note">
+                    <i class="fa-solid fa-lock"></i>
+                    Your information will be handled responsibly.
+                </p>
+
+
+            </form>
+
+
+            <!-- SUCCESS MESSAGE -->
+
+            <div class="form-success" id="formSuccess">
+
+                <div class="success-icon">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+
+                <h3>Message Submitted!</h3>
+
+              <p>
+    Thank you for contacting us. Your request has been received.
+    Keep your reference number to track its progress.
+</p>
+
+<div class="generated-reference">
+    <span>Your Request Reference</span>
+    <strong id="generatedReference">---</strong>
+</div>
+
+                <button type="button" id="sendAnother">
+                    Send Another Message
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+               <section class="knowledge-section" id="knowledge">
+
+    <div class="knowledge-heading">
+        <span class="section-tag-red">HELP CENTRE</span>
+        <h2>Knowledge Base</h2>
+        <p>
+            Find helpful guides and answers to common questions.
+            We're here to make things easier.
+        </p>
+    </div>
+
+    <!-- Search -->
+    <div class="knowledge-search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input
+            type="search"
+            id="knowledgeSearch"
+            placeholder="Search for an article..."
+        >
+    </div>
+
+    <!-- Category filters -->
+    <div class="knowledge-categories">
+        <button class="knowledge-filter active" data-category="all">
+            All Articles
+        </button>
+
+        <button class="knowledge-filter" data-category="getting-started">
+            Getting Started
+        </button>
+
+        <button class="knowledge-filter" data-category="account">
+            Account & Access
+        </button>
+
+        <button class="knowledge-filter" data-category="technical">
+            Technical Support
+        </button>
+
+        <button class="knowledge-filter" data-category="requests">
+            Contact & Requests
+        </button>
+    </div>
+
+    <!-- Article cards -->
+    <div class="knowledge-grid" id="knowledgeGrid">
+
+        <article class="knowledge-card"
+            data-category="getting-started"
+            data-title="How to use the support portal"
+            data-id="getting-started">
+
+            <div class="knowledge-icon">
+                <i class="fa-solid fa-compass"></i>
+            </div>
+
+            <span class="knowledge-label">GETTING STARTED</span>
+            <h3>How to use the support portal</h3>
+            <p>Learn how to find help, explore resources and contact our support team.</p>
+
+            <button class="read-article">
+                Read article <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </article>
+
+        <article class="knowledge-card"
+            data-category="getting-started"
+            data-title="Finding help quickly"
+            data-id="finding-help">
+
+            <div class="knowledge-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+            <span class="knowledge-label">GETTING STARTED</span>
+            <h3>Finding help quickly</h3>
+            <p>Discover how to use the search tools and browse helpful information.</p>
+
+            <button class="read-article">
+                Read article <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </article>
+
+        <article class="knowledge-card"
+            data-category="account"
+            data-title="Updating your account information"
+            data-id="account-information">
+
+            <div class="knowledge-icon">
+                <i class="fa-solid fa-user-gear"></i>
+            </div>
+
+            <span class="knowledge-label">ACCOUNT & ACCESS</span>
+            <h3>Updating your account information</h3>
+            <p>Understand how to request changes to your account details.</p>
+
+            <button class="read-article">
+                Read article <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </article>
+
+        <article class="knowledge-card"
+            data-category="account"
+            data-title="What to do if you cannot access your account"
+            data-id="account-access">
+
+            <div class="knowledge-icon">
+                <i class="fa-solid fa-lock"></i>
+            </div>
+
+            <span class="knowledge-label">ACCOUNT & ACCESS</span>
+            <h3>What to do if you cannot access your account</h3>
+            <p>Steps to take when you're having trouble accessing your account.</p>
+
+            <button class="read-article">
+                Read article <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </article>
+
+        <article class="knowledge-card"
+            data-category="technical"
+            data-title="Troubleshooting common technical problems"
+            data-id="troubleshooting">
+
+            <div class="knowledge-icon">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+            </div>
+
+            <span class="knowledge-label">TECHNICAL SUPPORT</span>
+            <h3>Troubleshooting common technical problems</h3>
+            <p>Try these basic checks when something isn't working properly.</p>
+
+            <button class="read-article">
+                Read article <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </article>
+
+        <article class="knowledge-card"
+            data-category="technical"
+            data-title="Reporting a technical issue"
+            data-id="technical-issue">
+
+            <div class="knowledge-icon">
+                <i class="fa-solid fa-bug"></i>
+            </div>
+
+            <span class="knowledge-label">TECHNICAL SUPPORT</span>
+            <h3>Reporting a technical issue</h3>
+            <p>Learn what information to include when reporting a problem.</p>
+
+            <button class="read-article">
+                Read article <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </article>
+
+        <article class="knowledge-card"
+            data-category="requests"
+            data-title="How to submit an enquiry"
+            data-id="submit-enquiry">
+
+            <div class="knowledge-icon">
+                <i class="fa-solid fa-paper-plane"></i>
+            </div>
+
+            <span class="knowledge-label">CONTACT & REQUESTS</span>
+            <h3>How to submit an enquiry</h3>
+            <p>Find out how to send a message to our customer support team.</p>
+
+            <button class="read-article">
+                Read article <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </article>
+
+        <article class="knowledge-card"
+            data-category="requests"
+            data-title="Attaching screenshots and documents"
+            data-id="attachments">
+
+            <div class="knowledge-icon">
+                <i class="fa-solid fa-paperclip"></i>
+            </div>
+
+            <span class="knowledge-label">CONTACT & REQUESTS</span>
+            <h3>Attaching screenshots and documents</h3>
+            <p>Learn how attachments can help us understand your enquiry.</p>
+
+            <button class="read-article">
+                Read article <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </article>
+
+    </div>
+
+    <p class="knowledge-no-results" id="knowledgeNoResults">
+        No articles found. Try another search or category.
+    </p>
+
+    <!-- Article reading view -->
+    <div class="article-view" id="articleView">
+
+        <button class="back-to-articles" id="backToArticles">
+            <i class="fa-solid fa-arrow-left"></i>
+            Back to articles
+        </button>
+
+        <div class="article-content" id="articleContent"></div>
+
+        <div class="article-feedback">
+            <h3>Was this article helpful?</h3>
+            <p>Your feedback helps us improve our support resources.</p>
+
+            <div class="feedback-buttons">
+                <button class="feedback-button" data-feedback="yes">
+                    <i class="fa-regular fa-thumbs-up"></i>
+                    Yes, helpful
+                </button>
+
+                <button class="feedback-button" data-feedback="no">
+                    <i class="fa-regular fa-thumbs-down"></i>
+                    Not helpful
+                </button>
+            </div>
+
+            <p class="feedback-message" id="feedbackMessage"></p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+              
+<!-- =====================================
+     FAQ SECTION
+===================================== -->
+
+<section class="faq-section" id="faq">
+
+    <!-- FAQ HEADER -->
+
+    <div class="faq-heading">
+
+        <span class="section-tag-red">HELP & INFORMATION</span>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <p>
+            Find answers to common questions about our
+            customer support services.
+        </p>
+
+    </div>
+
+
+    <!-- FAQ SEARCH -->
+
+    <div class="faq-search">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+            type="text"
+            id="faqSearch"
+            placeholder="Search for a question..."
+        >
+
+    </div>
+
+
+    <!-- FAQ CATEGORIES -->
+
+    <div class="faq-categories">
+
+        <button class="faq-category active" data-category="all">
+            All Questions
+        </button>
+
+        <button class="faq-category" data-category="general">
+            General
+        </button>
+
+        <button class="faq-category" data-category="account">
+            Account
+        </button>
+
+        <button class="faq-category" data-category="technical">
+            Technical
+        </button>
+
+        <button class="faq-category" data-category="support">
+            Support
+        </button>
+
+    </div>
+
+
+    <!-- FAQ CONTENT -->
+
+    <div class="faq-container" id="faqContainer">
+
+
+        <!-- QUESTION 1 -->
+
+        <div class="faq-item" data-category="general">
+
+            <button class="faq-question">
+
+                <span>What is this customer support portal?</span>
+
+                <i class="fa-solid fa-plus"></i>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    This portal provides a central place where
+                    customers can find helpful information,
+                    browse common questions and contact our
+                    support team whenever they need assistance.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- QUESTION 2 -->
+
+        <div class="faq-item" data-category="account">
+
+            <button class="faq-question">
+
+                <span>How can I get help with my account?</span>
+
+                <i class="fa-solid fa-plus"></i>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Visit the Contact Support section and select
+                    Account Issues from the category dropdown.
+                    Provide a clear description of the problem
+                    so our team can assist you.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- QUESTION 3 -->
+
+        <div class="faq-item" data-category="technical">
+
+            <button class="faq-question">
+
+                <span>What should I do if I encounter a technical issue?</span>
+
+                <i class="fa-solid fa-plus"></i>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    First, refresh the page and check your internet
+                    connection. If the issue continues, contact
+                    our support team and explain what happened.
+                    You can also attach a screenshot.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- QUESTION 4 -->
+
+        <div class="faq-item" data-category="support">
+
+            <button class="faq-question">
+
+                <span>How do I contact customer support?</span>
+
+                <i class="fa-solid fa-plus"></i>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    You can contact our team using the Contact
+                    Support option in the sidebar, the contact
+                    section on the homepage or the floating
+                    support button.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- QUESTION 5 -->
+
+        <div class="faq-item" data-category="support">
+
+            <button class="faq-question">
+
+                <span>How long does it take to receive a response?</span>
+
+                <i class="fa-solid fa-plus"></i>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Response times depend on the nature and
+                    complexity of your enquiry. Our team will
+                    respond as soon as possible.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- QUESTION 6 -->
+
+        <div class="faq-item" data-category="general">
+
+            <button class="faq-question">
+
+                <span>Can I attach a screenshot when reporting an issue?</span>
+
+                <i class="fa-solid fa-plus"></i>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Yes. The Contact Support form allows you
+                    to attach images and supported documents
+                    to help explain your issue.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- QUESTION 7 -->
+
+        <div class="faq-item" data-category="account">
+
+            <button class="faq-question">
+
+                <span>Is my personal information protected?</span>
+
+                <i class="fa-solid fa-plus"></i>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Your information should be handled securely
+                    and only used for legitimate support purposes
+                    in accordance with the organisation's privacy
+                    policy.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- QUESTION 8 -->
+
+        <div class="faq-item" data-category="technical">
+
+            <button class="faq-question">
+
+                <span>What if the website is not loading properly?</span>
+
+                <i class="fa-solid fa-plus"></i>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Check your internet connection, refresh the
+                    browser and try again. If the problem persists,
+                    submit a technical support enquiry.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- NO RESULTS -->
+
+        <div class="faq-no-results" id="faqNoResults">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <h3>No questions found</h3>
+
+            <p>
+                Try another search term or contact our support team.
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- FAQ BOTTOM BANNER -->
+
+    <div class="faq-bottom">
+
+        <div class="faq-bottom-icon">
+            <i class="fa-solid fa-headset"></i>
+        </div>
+
+        <div class="faq-bottom-text">
+
+            <h3>Still have questions?</h3>
+
+            <p>
+                Can't find the answer you're looking for?
+                Our support team is ready to help.
+            </p>
+
+        </div>
+
+        <a href="#contact" class="faq-contact-button">
+            Contact Support
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</section>
+
+
+
+               
+<section class="request-section" id="requests">
+
+    <div class="request-heading">
+        <span class="section-tag-red">REQUEST ASSISTANCE</span>
+        <h2>Submit a Support Request</h2>
+        <p>
+            Tell us what you need help with. Our support team will
+            review your request and assist you.
+        </p>
+    </div>
+
+    <div class="request-layout">
+
+        <div class="request-information">
+            <div>
+                <span class="request-small-heading">WE'RE READY TO HELP</span>
+                <h3>How can we assist you today?</h3>
+                <p>
+                    Submit your request with the necessary details.
+                    The more information you provide, the easier it
+                    will be for our team to understand your concern.
+                </p>
+            </div>
+
+            <div class="request-info-points">
+                <div>
+                    <i class="fa-solid fa-clipboard-check"></i>
+                    <span>Provide clear information about your issue.</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-paperclip"></i>
+                    <span>Attach relevant screenshots or documents.</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-headset"></i>
+                    <span>Our team will review your request.</span>
+                </div>
+            </div>
+
+            <div class="request-decoration">
+                <i class="fa-solid fa-file-circle-check"></i>
+            </div>
+        </div>
+
+        <div class="request-form-container">
+
+            <div class="request-form-heading">
+                <h3>Request Details</h3>
+                <p>Fields marked with * are required.</p>
+            </div>
+
+            <form id="requestForm">
+
+                <div class="request-form-row">
+
+                    <div class="request-field">
+                        <label for="requestName">Full Name *</label>
+                        <input
+                            type="text"
+                            id="requestName"
+                            name="name"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+                    <div class="request-field">
+                        <label for="requestEmail">Email Address *</label>
+                        <input
+                            type="email"
+                            id="requestEmail"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="request-form-row">
+
+                    <div class="request-field">
+                        <label for="requestCategory">Request Category *</label>
+                        <select id="requestCategory" name="category" required>
+                            <option value="">Select a category</option>
+                            <option value="Technical Support">Technical Support</option>
+                            <option value="Account and Access">Account and Access</option>
+                            <option value="Billing and Payments">Billing and Payments</option>
+                            <option value="General Enquiry">General Enquiry</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="request-field">
+                        <label for="requestPriority">Priority *</label>
+                        <select id="requestPriority" name="priority" required>
+                            <option value="">Select priority</option>
+                            <option value="Low">Low</option>
+                            <option value="Normal">Normal</option>
+                            <option value="High">High</option>
+                            <option value="Urgent">Urgent</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="request-field">
+                    <label for="requestSubject">Request Subject *</label>
+                    <input
+                        type="text"
+                        id="requestSubject"
+                        name="subject"
+                        placeholder="Briefly describe your issue"
+                        required
+                    >
+                </div>
+
+                <div class="request-field">
+                    <label for="requestDescription">Describe Your Request *</label>
+                    <textarea
+                        id="requestDescription"
+                        name="description"
+                        rows="6"
+                        placeholder="Please provide as much detail as possible..."
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="request-field">
+                    <label for="requestAttachment">Attach a File (Optional)</label>
+                    <input
+                        type="file"
+                        id="requestAttachment"
+                        name="attachment"
+                        accept="image/*,.pdf,.doc,.docx"
+                    >
+                    <small>You can attach a screenshot or relevant document.</small>
+                </div>
+
+                <button type="submit" class="request-submit-button">
+                    Submit Request
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+                <p class="request-form-note">
+                    Please avoid including passwords or other confidential information.
+                </p>
+
+            </form>
+
+            <div class="request-success" id="requestSuccess">
+                <div class="request-success-icon">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+
+                <h3>Request Submitted!</h3>
+
+                <p>
+                    Thank you for contacting us. Your request has been
+                    recorded in this demonstration.
+                </p>
+
+                <button type="button" id="submitAnotherRequest">
+                    Submit Another Request
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- REQUEST TRACKING SECTION -->
+<section class="tracking-section" id="tracking">
+
+    <div class="tracking-heading">
+        <span class="section-tag-red">REQUEST STATUS</span>
+        <h2>Track Your Request</h2>
+        <p>
+            Enter your request reference number and email address
+            to check the latest status of your enquiry.
+        </p>
+    </div>
+
+    <div class="tracking-container">
+
+        <div class="tracking-icon">
+            <i class="fa-solid fa-magnifying-glass-chart"></i>
+        </div>
+
+        <h3>Where is your request?</h3>
+
+        <p class="tracking-description">
+            Use the reference number provided when you submitted
+            your support request.
+        </p>
+
+        <form id="trackingForm">
+
+            <div class="tracking-field">
+                <label for="trackingReference">Request Reference</label>
+                <input
+                    type="text"
+                    id="trackingReference"
+                    placeholder="Example: REQ-123456"
+                    required
+                >
+            </div>
+
+            <div class="tracking-field">
+                <label for="trackingEmail">Email Address</label>
+                <input
+                    type="email"
+                    id="trackingEmail"
+                    placeholder="Enter the email used for your request"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="tracking-button">
+                Track Request
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </form>
+
+        <div class="tracking-result" id="trackingResult">
+
+            <div class="tracking-result-header">
+                <div>
+                    <span>REQUEST REFERENCE</span>
+                    <h3 id="resultReference">---</h3>
+                </div>
+
+                <span class="tracking-status" id="resultStatus">
+                    Pending
+                </span>
+            </div>
+
+            <div class="tracking-details">
+                <div>
+                    <span>Subject</span>
+                    <strong id="resultSubject">---</strong>
+                </div>
+
+                <div>
+                    <span>Category</span>
+                    <strong id="resultCategory">---</strong>
+                </div>
+
+                <div>
+                    <span>Priority</span>
+                    <strong id="resultPriority">---</strong>
+                </div>
+
+                <div>
+                    <span>Date Submitted</span>
+                    <strong id="resultDate">---</strong>
+                </div>
+            </div>
+
+            <div class="tracking-progress">
+                <h4>Request Progress</h4>
+
+                <div class="progress-steps">
+
+                    <div class="progress-step completed" id="stepSubmitted">
+                        <span class="progress-dot"></span>
+                        <div>
+                            <strong>Submitted</strong>
+                            <small>Your request has been received.</small>
+                        </div>
+                    </div>
+
+                    <div class="progress-step" id="stepReview">
+                        <span class="progress-dot"></span>
+                        <div>
+                            <strong>Under Review</strong>
+                            <small>Your request is being reviewed.</small>
+                        </div>
+                    </div>
+
+                    <div class="progress-step" id="stepResolved">
+                        <span class="progress-dot"></span>
+                        <div>
+                            <strong>Resolved</strong>
+                            <small>Your request has been completed.</small>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <p class="tracking-error" id="trackingError">
+            We couldn't find a request matching those details.
+            Please check your reference number and email address.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="footer">
+                <p>© 2026 SupportHub. All rights reserved.</p>
+                <p>We're always here to help.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- FLOATING CONTACT BUTTON -->
+    <a href="#contact" class="floating-support" title="Contact Support">
+        <i class="fa-solid fa-headset"></i>
+    </a>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

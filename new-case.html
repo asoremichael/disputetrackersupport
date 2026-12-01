@@ -1,0 +1,491 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create New Case | SupportHub</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+      
+
+        .new-case-page {
+            min-height: 100vh;
+            padding: 35px 20px 60px;
+            background: var(--bg-color, #f5f6f8);
+        }
+
+        .new-case-wrapper {
+            max-width: 950px;
+            margin: auto;
+        }
+
+        .new-case-topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 35px;
+        }
+
+        .new-case-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .new-case-brand-icon {
+            width: 42px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #c62828;
+            color: white;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .new-case-brand-text {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-color, #222);
+        }
+
+        .new-case-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            color: #c62828;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .new-case-back:hover {
+            opacity: 0.75;
+        }
+
+        .new-case-heading {
+            margin-bottom: 25px;
+        }
+
+        .new-case-heading h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+            color: var(--text-color, #222);
+        }
+
+        .new-case-heading p {
+            color: var(--text-secondary, #777);
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .new-case-card {
+            background: var(--card-bg, #ffffff);
+            border: 1px solid var(--border-color, #e5e7eb);
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+        }
+
+        .new-case-section-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-color, #222);
+            margin-bottom: 22px;
+        }
+
+        .new-case-section-title i {
+            color: #c62828;
+        }
+
+        .new-case-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .new-case-field {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+        .new-case-field.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .new-case-field label {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-color, #333);
+        }
+
+        .new-case-field input,
+        .new-case-field select,
+        .new-case-field textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 13px 14px;
+            border: 1px solid var(--border-color, #ddd);
+            border-radius: 9px;
+            background: var(--input-bg, #fff);
+            color: var(--text-color, #222);
+            font-family: inherit;
+            font-size: 14px;
+            outline: none;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .new-case-field input:focus,
+        .new-case-field select:focus,
+        .new-case-field textarea:focus {
+            border-color: #c62828;
+            box-shadow: 0 0 0 3px rgba(198, 40, 40, 0.10);
+        }
+
+        .new-case-field textarea {
+            min-height: 150px;
+            resize: vertical;
+            line-height: 1.6;
+        }
+
+        .new-case-field input::placeholder,
+        .new-case-field textarea::placeholder {
+            color: #999;
+        }
+
+        .new-case-divider {
+            border: none;
+            border-top: 1px solid var(--border-color, #e5e7eb);
+            margin: 30px 0;
+        }
+
+        .new-case-actions {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .new-case-cancel {
+            text-decoration: none;
+            padding: 13px 20px;
+            border-radius: 9px;
+            color: var(--text-color, #333);
+            font-size: 14px;
+            font-weight: 600;
+            border: 1px solid var(--border-color, #ddd);
+        }
+
+        .new-case-submit {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 13px 22px;
+            border: none;
+            border-radius: 9px;
+            background: #c62828;
+            color: #fff;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .new-case-submit:hover {
+            background: #a91f1f;
+            transform: translateY(-1px);
+        }
+
+        .new-case-note {
+            margin-top: 20px;
+            font-size: 13px;
+            color: var(--text-secondary, #777);
+            display: flex;
+            gap: 8px;
+            align-items: flex-start;
+            line-height: 1.6;
+        }
+
+        .new-case-note i {
+            color: #c62828;
+            margin-top: 3px;
+        }
+
+        /* =================================
+           RESPONSIVE
+        ================================= */
+
+        @media (max-width: 650px) {
+
+            .new-case-page {
+                padding: 25px 15px 40px;
+            }
+
+            .new-case-topbar {
+                align-items: flex-start;
+                flex-direction: column;
+                margin-bottom: 25px;
+            }
+
+            .new-case-heading h1 {
+                font-size: 25px;
+            }
+
+            .new-case-card {
+                padding: 22px 18px;
+            }
+
+            .new-case-grid {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            .new-case-field.full-width {
+                grid-column: auto;
+            }
+
+            .new-case-actions {
+                flex-direction: column-reverse;
+                align-items: stretch;
+            }
+
+            .new-case-submit,
+            .new-case-cancel {
+                text-align: center;
+                width: 100%;
+                box-sizing: border-box;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="new-case-page">
+
+        <div class="new-case-wrapper">
+
+            <!-- TOP BAR -->
+            <header class="new-case-topbar">
+
+                <div class="new-case-brand">
+                    <div class="new-case-brand-icon">S</div>
+
+                    <div class="new-case-brand-text">
+                        SupportHub
+                    </div>
+                </div>
+
+                <a href="cases.html" class="new-case-back">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Cases
+                </a>
+
+            </header>
+
+
+            <!-- PAGE HEADING -->
+            <section class="new-case-heading">
+
+                <h1>Create a New Case</h1>
+
+                <p>
+                    Register a customer enquiry, complaint or support request.
+                </p>
+
+            </section>
+
+
+            <!-- FORM CARD -->
+            <section class="new-case-card">
+
+                <form id="newCaseForm">
+
+                    <!-- CUSTOMER INFORMATION -->
+                    <div class="new-case-section-title">
+                        <i class="fas fa-user"></i>
+                        Customer Information
+                    </div>
+
+                    <div class="new-case-grid">
+
+                        <div class="new-case-field">
+                            <label for="customerName">Customer Name *</label>
+
+                            <input
+                                type="text"
+                                id="customerName"
+                                placeholder="Enter customer's full name"
+                                required>
+                        </div>
+
+
+                        <div class="new-case-field">
+                            <label for="customerEmail">Customer Email *</label>
+
+                            <input
+                                type="email"
+                                id="customerEmail"
+                                placeholder="Enter customer's email"
+                                required>
+                        </div>
+
+
+                        <div class="new-case-field">
+                            <label for="customerPhone">Customer Phone Number</label>
+
+                            <input
+                                type="tel"
+                                id="customerPhone"
+                                placeholder="Enter customer's phone number">
+                        </div>
+
+                    </div>
+
+
+                    <hr class="new-case-divider">
+
+
+                    <!-- CASE INFORMATION -->
+                    <div class="new-case-section-title">
+                        <i class="fas fa-folder-open"></i>
+                        Case Information
+                    </div>
+
+                    <div class="new-case-grid">
+
+                        <div class="new-case-field full-width">
+                            <label for="caseSubject">Case Subject *</label>
+
+                            <input
+                                type="text"
+                                id="caseSubject"
+                                placeholder="Briefly describe the issue"
+                                required>
+                        </div>
+
+
+                        <div class="new-case-field">
+                            <label for="caseCategory">Case Category *</label>
+
+                            <select id="caseCategory" required>
+                                <option value="">Select category</option>
+                                <option value="Technical Support">Technical Support</option>
+                                <option value="Billing">Billing</option>
+                                <option value="Account">Account</option>
+                                <option value="General">General</option>
+                                <option value="Complaint">Complaint</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+
+                        <div class="new-case-field">
+                            <label for="casePriority">Priority Level *</label>
+
+                            <select id="casePriority" required>
+                                <option value="">Select priority</option>
+                                <option value="Low">Low</option>
+                                <option value="Medium">Medium</option>
+                                <option value="High">High</option>
+                                <option value="Urgent">Urgent</option>
+                            </select>
+                        </div>
+
+
+                        <div class="new-case-field">
+                            <label for="caseSource">Case Source *</label>
+
+                            <select id="caseSource" required>
+                                <option value="">Select source</option>
+                                <option value="Phone Call">Phone Call</option>
+                                <option value="Email">Email</option>
+                                <option value="Live Chat">Live Chat</option>
+                                <option value="Walk-in">Walk-in</option>
+                                <option value="Social Media">Social Media</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+
+                        <div class="new-case-field">
+                            <label for="assignedAgent">Assigned Agent *</label>
+
+                            <input
+                                type="text"
+                                id="assignedAgent"
+                                placeholder="Enter staff member's name"
+                                required>
+                        </div>
+
+
+                        <div class="new-case-field full-width">
+                            <label for="caseDescription">Case Description *</label>
+
+                            <textarea
+                                id="caseDescription"
+                                placeholder="Provide details about the customer's issue, enquiry or complaint..."
+                                required></textarea>
+                        </div>
+
+                    </div>
+
+
+                    <!-- FORM ACTIONS -->
+                    <div class="new-case-actions">
+
+                        <a href="cases.html" class="new-case-cancel">
+                            Cancel
+                        </a>
+
+                        <button type="submit" class="new-case-submit">
+                            <i class="fas fa-plus"></i>
+                            Create Case
+                        </button>
+
+                    </div>
+
+                </form>
+
+
+                <!-- NOTE -->
+                <div class="new-case-note">
+                    <i class="fas fa-info-circle"></i>
+
+                    <span>
+                        Case reference numbers will be generated automatically
+                        after the case is created.
+                    </span>
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="new-case.js"></script>
+
+</body>
+</html>

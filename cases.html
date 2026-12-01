@@ -1,0 +1,492 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cases | SupportHub</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="sidebar-header">
+
+                <div class="logo">
+                    <i class="fa-solid fa-headset"></i>
+                    <span>Support<span class="logo-highlight">Hub</span></span>
+                </div>
+
+                <button class="sidebar-close" id="sidebarClose">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+            </div>
+
+
+            <!-- SIDEBAR MENU -->
+            <nav class="sidebar-menu">
+
+                <p class="menu-label">MAIN MENU</p>
+
+                <a href="index.html#home" class="menu-link">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Overview</span>
+                </a>
+
+                <a href="index.html#knowledge" class="menu-link">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>Knowledge Base</span>
+                </a>
+
+                <a href="index.html#faq" class="menu-link">
+                    <i class="fa-solid fa-circle-question"></i>
+                    <span>FAQs</span>
+                </a>
+
+                <a href="cases.html" class="menu-link active">
+                    <i class="fa-solid fa-folder-open"></i>
+                    <span>Cases</span>
+                </a>
+
+
+                <p class="menu-label">SUPPORT</p>
+
+                <a href="index.html#contact" class="menu-link contact-link">
+                    <i class="fa-solid fa-headset"></i>
+                    <span>Contact Support</span>
+                </a>
+
+                <a href="index.html#requests" class="menu-link">
+                    <i class="fa-solid fa-ticket"></i>
+                    <span>Submit a Request</span>
+                </a>
+
+            </nav>
+
+
+            <!-- SIDEBAR FOOTER -->
+            <div class="sidebar-footer">
+
+                <div class="support-status">
+                    <span class="status-dot"></span>
+                    <span>Support team available</span>
+                </div>
+
+                <p>Need help? We're here for you.</p>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content" id="mainContent">
+
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <div class="topbar-left">
+
+                    <button class="sidebar-toggle" id="sidebarToggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+
+                    <div class="breadcrumb">
+                        <span>Support Center</span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                        <strong>Cases</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="topbar-right">
+
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+
+                    <div class="user-profile">
+                        <div class="user-avatar">U</div>
+                        <span>My Account</span>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- CASES PAGE CONTENT -->
+            <div class="cases-page-content" id="casesPage">
+
+
+                <!-- PAGE HEADING -->
+                <section class="cases-header">
+
+                    <div class="cases-heading-text">
+
+                        <span class="section-tag-red">CASE MANAGEMENT</span>
+
+                        <h1>Cases</h1>
+
+                        <p>
+                            Manage, track and review customer support cases
+                            from one central location.
+                        </p>
+
+                    </div>
+
+                    <button  class="new-case-button" id="newCaseButton">
+                        <i class="fa-solid fa-plus"></i>
+                        New Case
+                    </button>
+
+                </section>
+
+
+                <!-- SUMMARY CARDS -->
+                <section class="cases-stats">
+
+                    <div class="case-stat-card">
+
+                        <div class="case-stat-top">
+                            <span>Total Cases</span>
+                            <i class="fa-solid fa-folder-open"></i>
+                        </div>
+
+                        <h3 id="totalCases">0</h3>
+
+                        <p>All recorded cases</p>
+
+                    </div>
+
+
+                    <div class="case-stat-card">
+
+                        <div class="case-stat-top">
+                            <span>Open</span>
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+
+                        <h3 id="openCases">0</h3>
+
+                        <p>Awaiting attention</p>
+
+                    </div>
+
+
+                    <div class="case-stat-card">
+
+                        <div class="case-stat-top">
+                            <span>In Progress</span>
+                            <i class="fa-solid fa-spinner"></i>
+                        </div>
+
+                        <h3 id="progressCases">0</h3>
+
+                        <p>Currently being handled</p>
+
+                    </div>
+
+
+                    <div class="case-stat-card">
+
+                        <div class="case-stat-top">
+                            <span>Resolved</span>
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+
+                        <h3 id="resolvedCases">0</h3>
+
+                        <p>Successfully completed</p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- SEARCH AND FILTERS -->
+                <section class="cases-toolbar">
+
+                    <div class="cases-search">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input
+                            type="text"
+                            id="caseSearch"
+                            placeholder="Search cases, customers or subjects..."
+                        >
+
+                    </div>
+
+
+                    <div class="cases-filters">
+
+                        <select id="caseStatusFilter">
+                            <option value="all">All Statuses</option>
+                            <option value="Open">Open</option>
+                            <option value="In Progress">In Progress</option>
+                            <option value="Resolved">Resolved</option>
+                        </select>
+
+                        <select id="casePriorityFilter">
+                            <option value="all">All Priorities</option>
+                            <option value="High">High</option>
+                            <option value="Medium">Medium</option>
+                            <option value="Low">Low</option>
+                        </select>
+
+                    </div>
+
+                </section>
+
+
+                <!-- CASE TABLE -->
+                <section class="cases-table-section">
+
+                    <div class="cases-table-heading">
+
+                        <div>
+                            <h2>All Cases</h2>
+                            <p>View and manage customer enquiries.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="cases-table-container">
+
+                        <table class="cases-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Case ID</th>
+                                    <th>Customer</th>
+                                    <th>Subject</th>
+                                    <th>Category</th>
+                                    <th>Priority</th>
+                                    <th>Status</th>
+                                    <th>Date</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="casesTableBody">
+
+                                <!-- JavaScript will populate this area -->
+
+                            </tbody>
+
+                        </table>
+
+
+                        <div class="cases-empty-state" id="casesEmptyState">
+
+                            <div class="empty-case-icon">
+                                <i class="fa-solid fa-folder-open"></i>
+                            </div>
+
+                            <h3>No cases found</h3>
+
+                            <p>
+                                Cases will appear here when available.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+
+
+
+    <!-- CASE DETAILS MODAL -->
+<div class="case-modal-overlay" id="caseModal">
+
+    <div class="case-modal">
+
+        <!-- Modal Header -->
+        <div class="case-modal-header">
+
+            <div>
+                <span class="case-modal-label">CASE DETAILS</span>
+                <h2 id="modalCaseTitle">Case Details</h2>
+            </div>
+
+            <button class="case-modal-close" id="closeCaseModal" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+        <!-- Case Summary -->
+        <div class="case-modal-body">
+
+            <div class="case-modal-summary">
+
+                <div class="case-modal-info">
+                    <span>Case ID</span>
+                    <strong id="modalCaseId">--</strong>
+                </div>
+
+                <div class="case-modal-info">
+                    <span>Customer</span>
+                    <strong id="modalCustomer">--</strong>
+                </div>
+
+                <div class="case-modal-info">
+    <span>Email Address</span>
+    <p id="modalCustomerEmail">Not provided</p>
+</div>
+
+                <div class="case-modal-info">
+                    <span>Category</span>
+                    <strong id="modalCategory">--</strong>
+                </div>
+
+                <div class="case-modal-info">
+                    <span>Date Created</span>
+                    <strong id="modalDate">--</strong>
+                </div>
+
+                <div class="case-modal-info">
+                    <span>Priority</span>
+                    <strong id="modalPriority">--</strong>
+                </div>
+
+                <div class="case-modal-info">
+                    <span>Status</span>
+                    <strong id="modalStatus">--</strong>
+                </div>
+
+            </div>
+
+            <!-- Subject -->
+            <div class="case-modal-subject">
+
+                <h3>Case Subject</h3>
+
+                <p id="modalSubject">--</p>
+
+            </div>
+
+            <!-- Timeline -->
+            <div class="case-timeline-section">
+
+                <h3>Case Timeline</h3>
+
+                <div class="case-timeline" id="caseTimeline">
+
+                    <div class="timeline-item">
+
+                        <div class="timeline-dot"></div>
+
+                        <div class="timeline-content">
+                            <strong>Case Submitted</strong>
+                            <p>This case was recorded in the system.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="timeline-item">
+
+                        <div class="timeline-dot"></div>
+
+                        <div class="timeline-content">
+                            <strong>Case Status</strong>
+                            <p id="timelineStatusText">Current case status.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Modal Footer -->
+        <div class="case-modal-footer">
+
+            <button class="case-modal-footer-close" id="closeCaseModalFooter">
+                Close
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+<!-- DELETE CONFIRMATION MODAL -->
+<div class="case-modal-overlay" id="deleteConfirmModal">
+
+    <div class="case-modal delete-confirm-modal">
+
+        <div class="case-modal-header">
+            <div>
+                <span class="case-modal-label">CONFIRM ACTION</span>
+                <h2>Delete Case?</h2>
+            </div>
+        </div>
+
+        <div class="case-modal-body">
+            <p id="deleteCaseMessage">
+                Are you sure you want to delete this case?
+            </p>
+
+            <p class="delete-warning">
+                This action cannot be undone.
+            </p>
+        </div>
+
+        <div class="case-modal-footer">
+            <button type="button" id="cancelDelete">
+                Cancel
+            </button>
+
+            <button type="button" id="confirmDelete">
+                Yes, Delete
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+    <script src="cases.js"></script>
+
+</body>
+
+</html>
